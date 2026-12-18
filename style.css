@@ -1,0 +1,209 @@
+* {
+  box-sizing: border-box;
+  font-family: 'Plus Jakarta Sans', Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: #2b2623;
+  padding: 36px 14px 56px;
+  position: relative;
+  overflow-x: hidden;
+  background:
+    radial-gradient(circle at 12% 10%, #fde8dc 0%, transparent 42%),
+    radial-gradient(circle at 88% 18%, #dceee3 0%, transparent 45%),
+    radial-gradient(circle at 50% 95%, #f5e6c8 0%, transparent 50%),
+    #faf6f0;
+}
+
+.blob {
+  position: fixed;
+  border-radius: 999px;
+  filter: blur(55px);
+  opacity: 0.55;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.blob-1 { width: 260px; height: 260px; background: #f4b8c1; top: -60px; left: -60px; }
+.blob-2 { width: 240px; height: 240px; background: #a8d5ba; top: 140px; right: -70px; }
+.blob-3 { width: 280px; height: 280px; background: #e8c98b; bottom: -90px; left: 25%; }
+
+.wrap {
+  position: relative;
+  z-index: 1;
+  max-width: 680px;
+  margin: auto;
+}
+
+.hero {
+  text-align: center;
+  margin-bottom: 22px;
+  padding: 24px 18px;
+  border-radius: 22px;
+  background: rgba(255, 255, 255, 0.72);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(201, 162, 102, 0.35);
+  box-shadow: 0 12px 30px rgba(84, 62, 40, 0.08);
+}
+
+.badge {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #6b4e2e;
+  background: linear-gradient(90deg, #f7e4c6, #e5f3ea);
+  padding: 5px 12px;
+  border-radius: 999px;
+  margin-bottom: 10px;
+}
+
+h1 {
+  margin: 0 0 8px;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 38px;
+  line-height: 1.1;
+  background: linear-gradient(120deg, #2d5a47, #9c6644, #b5835a);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero p {
+  margin: 0;
+  color: #635850;
+  font-size: 14px;
+}
+
+.box {
+  background: rgba(255, 255, 255, 0.84);
+  backdrop-filter: blur(12px);
+  padding: 22px;
+  border-radius: 20px;
+  margin-bottom: 18px;
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  box-shadow: 0 14px 32px rgba(67, 51, 36, 0.08);
+}
+
+form {
+  display: grid;
+  gap: 14px;
+}
+
+.field label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: #4a3f37;
+  margin-bottom: 6px;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 11px 14px;
+  border: 1.5px solid #e3d8ca;
+  border-radius: 12px;
+  font-size: 14px;
+  background: rgba(255, 255, 255, 0.92);
+  color: #2b2623;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+input:focus, textarea:focus {
+  outline: none;
+  border-color: #b07d4f;
+  box-shadow: 0 0 0 4px rgba(176, 125, 79, 0.16);
+}
+
+button {
+  padding: 12px 16px;
+  border: 0;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #2d6a4f, #40916c 55%, #b07d4f);
+  color: #fff;
+  font-weight: 700;
+  font-size: 14px;
+  cursor: pointer;
+  box-shadow: 0 8px 18px rgba(45, 106, 79, 0.25);
+  transition: transform 0.15s, filter 0.2s;
+}
+
+button:hover {
+  filter: brightness(1.05);
+  transform: translateY(-1px);
+}
+
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.top h2 {
+  margin: 0;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 26px;
+  color: #2d5a47;
+}
+
+.pill {
+  font-size: 12px;
+  font-weight: 700;
+  color: #6b4e2e;
+  background: #f6e7cf;
+  padding: 5px 12px;
+  border-radius: 999px;
+}
+
+#cari {
+  margin-bottom: 14px;
+}
+
+.item {
+  border-left: 4px solid #c9975b;
+  border-top: 1px solid #efe6da;
+  border-right: 1px solid #efe6da;
+  border-bottom: 1px solid #efe6da;
+  border-radius: 14px;
+  padding: 14px 16px;
+  margin-bottom: 12px;
+  background: linear-gradient(135deg, #fffdf9, #fdf5f7 65%, #f3faf5);
+}
+
+.item-head {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.email {
+  color: #2d6a4f;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.pesan {
+  margin: 9px 0;
+  white-space: pre-line;
+  line-height: 1.5;
+}
+
+.meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12px;
+  color: #7a6f67;
+}
+
+.hapus {
+  background: linear-gradient(135deg, #e11d48, #be123c);
+  box-shadow: none;
+  padding: 6px 12px;
+  font-size: 12px;
+  border-radius: 8px;
+}
